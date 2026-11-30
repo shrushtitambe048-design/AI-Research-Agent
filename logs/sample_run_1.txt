@@ -1,0 +1,18 @@
+
+AI RESEARCH ASSISTANT AGENT - SAMPLE RUN 1
+
+Research Goal:
+Research the applications of Agentic AI in healthcare.
+
+1. Research planner created a plan with four steps.
+2. Gemini AI selected a web search action.
+3. Web search returned relevant website results.
+4. Gemini selected a webpage-reading action.
+5. Webpage content was successfully extracted.
+6. Research history was used to prepare a report.
+7. Markdown report was saved successfully.
+
+Output:
+outputs/reports/research_report.md
+
+Status: Successful execution

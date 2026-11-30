@@ -1,0 +1,21 @@
+
+AI RESEARCH ASSISTANT AGENT - SAMPLE RUN 2
+
+Test Scenario:
+Webpage reading failure.
+
+Expected Behaviour:
+1. Agent selects a webpage to read.
+2. Webpage reading tool encounters an error.
+3. Agent records the failure in its research history.
+4. Gemini receives the failure information.
+5. Agent selects another action instead of stopping.
+
+Actual Test:
+Invalid webpage test passed.
+
+Output:
+PASS: Webpage failure handling test
+
+Status:
+Tool failure handling verified.
